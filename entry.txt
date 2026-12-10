@@ -1,0 +1,1 @@
+On Friday at 11pm I deployed to production, and as the alerts started screaming I realized the only backup was the one I had deleted that morning.
